@@ -243,7 +243,7 @@
     .uploads-grid { grid-template-columns: repeat(2, 1fr); }
   }
 
-/* =========================
+  /* =========================
    TABLET
 ========================= */
 
@@ -269,46 +269,101 @@
 }
 
 /* =========================
-   MOBILE
+   MOBILE FIX
 ========================= */
 
-@media (max-width: 768px) {
+@media (max-width: 900px) {
 
-  .shell {
-    grid-template-columns: 1fr;
+  #app {
+    display: block;
+    width: 100%;
+    padding: 10px;
   }
 
-  .left,
-  .center,
-  .right {
+  #sidebar {
+    display: none;
+  }
+
+  #right {
+    display: none;
+  }
+
+  #center {
     width: 100%;
   }
 
-  .feature-row,
-  .music-row,
-  .player-grid {
-    grid-template-columns: 1fr;
+  .player-inner {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+  .player-art {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+}
+
+  .player-info {
+    width: 100%;
+    text-align: center;
+  }
+
+  .controls {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .vol-dots {
+    margin: 0;
+  }
+
+  .player-footer {
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
   }
 
   .uploads-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .hero-img-wrap {
-    height: 300px;
+  #hero .hero-cassette {
+    max-width: 120px;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .uploads-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .player-title {
+    font-size: 18px;
   }
 
   .player-art {
-    width: 100%;
-    height: auto;
+    max-width: 280px;
   }
 
-  .footer {
-    flex-direction: column;
+  .forecast {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  #hero .hero-img {
+    height: 220px;
+  }
+
+  #hero .hero-cassette {
+    max-width: 90px;
+    bottom: 8px;
+    right: 8px;
+  }
+
+  .player-footer {
     text-align: center;
-    gap: 10px;
   }
-
 }
 
 /* =========================
